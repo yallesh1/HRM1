@@ -1,6 +1,6 @@
-import { test, expect } from '../fixtures/baseFixtures.js';
-import { LoginPage } from '../pages/LoginPage.js';
-import loginData from '../test-data/loginData.json' assert { type: 'json' };
+import { test, expect } from '../../fixtures/baseFixtures.js';
+import { LoginPage } from '../../pages/LoginPage.js';
+import loginData from '../../test-data/loginData.json' assert { type: 'json' };
 
 test.describe('Login Tests', () => {
     

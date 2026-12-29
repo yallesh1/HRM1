@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
-import { LoginPage } from '../pages/LoginPage.js';
-import loginData from '../test-data/loginData.json' assert { type: 'json' };
+import { LoginPage } from '../../pages/LoginPage.js';
+import loginData from '../../test-data/loginData.json' assert { type: 'json' };
 
 test.describe('Login Extended Tests', () => {
 
